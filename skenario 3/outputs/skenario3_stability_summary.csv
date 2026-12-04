@@ -1,0 +1,8 @@
+,time_s,time_s,n_clusters,n_clusters,noise_pct,noise_pct,silhouette,silhouette,ari_bin,ari_bin,ami_bin,ami_bin,f1_bin,f1_bin,roc_auc,roc_auc,pr_auc,pr_auc
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+model,,,,,,,,,,,,,,,,,,
+Agglomerative_strat15k,22.8958,2.3364,2.0,0.0,0.0,0.0,0.8175,0.3101,0.1499,0.3353,0.1273,0.2846,,,,,,
+GMM_full,37.9939,36.6373,2.0,0.0,0.0,0.0,0.5452,0.1985,0.2126,0.299,0.1856,0.2687,,,,,,
+IsolationForest_full,3.3521,0.9326,,,,,,,0.0003,0.0004,0.0005,0.0007,0.0017,0.0017,0.6668,0.0105,0.4982,0.0098
+KMeans_full,2.3512,1.5941,2.0,0.0,0.0,0.0,0.3647,0.004,0.8715,0.0,0.8153,0.0,,,,,,
+LOF_strat15k,2.5469,1.2571,,,,,,,0.005,0.0013,0.0005,0.0003,0.2,0.005,0.477,0.0034,0.4346,0.0034
